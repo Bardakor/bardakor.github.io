@@ -21,12 +21,17 @@ pub fn Ticker(#[prop(default = false)] reverse: bool) -> impl IntoView {
     } else {
         meta.ticker_top
     };
+    let wrap_class = if text.trim().is_empty() {
+        "ticker-wrap ticker-wrap-empty overflow-hidden flex"
+    } else {
+        "ticker-wrap overflow-hidden py-3 border-b flex"
+    };
 
     let t1 = text.clone();
     let t2 = text.clone();
 
     view! {
-        <div class="ticker-wrap overflow-hidden py-3 border-b flex">
+        <div class=wrap_class>
             <div class={format!("{} flex w-max items-center pr-4", track_class)}>
                 <span class="font-sans text-[0.65rem] font-medium tracking-normal uppercase text-muted whitespace-nowrap pr-4">{t1.clone()}</span>
                 <span class="font-sans text-[0.65rem] font-medium tracking-normal uppercase text-muted whitespace-nowrap pr-4">{t2.clone()}</span>

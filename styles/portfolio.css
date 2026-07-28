@@ -89,6 +89,11 @@
 }
 
 /* ── TICKER KEYFRAMES ──────────────────────────── */
+:root {
+  --empty-ticker-space: 25px;
+  --half-empty-ticker-space: 12.5px;
+}
+
 .ticker-track {
   animation: marquee 25s linear infinite;
   /* Add padding equal to the gap between elements if any, handled in rust classes */
@@ -106,6 +111,42 @@
 @keyframes marquee-reverse {
   0% { transform: translateX(-100%); }
   100% { transform: translateX(0); }
+}
+
+/*
+ * Empty ticker rows still reserve their original 25px in document flow.
+ * The following section overlaps that reservation, then grows by the same
+ * amount, so the visible gap disappears without changing the page height.
+ */
+.ticker-wrap-empty {
+  height: var(--empty-ticker-space);
+  pointer-events: none;
+}
+
+.ticker-wrap-empty + .hero-section,
+.ticker-wrap-empty + .philosophy-section {
+  position: relative;
+  z-index: 1;
+  margin-top: calc(-1 * var(--empty-ticker-space));
+}
+
+.ticker-wrap-empty + .hero-section {
+  background: var(--color-bg);
+}
+
+.ticker-wrap-empty + .hero-section .portrait-panel {
+  min-height: calc(360px + var(--empty-ticker-space));
+}
+
+.ticker-wrap-empty + .philosophy-section > div {
+  padding-top: calc(clamp(32px, 5vw, 80px) + var(--half-empty-ticker-space));
+  padding-bottom: calc(clamp(32px, 5vw, 80px) + var(--half-empty-ticker-space));
+}
+
+@media (min-width: 768px) {
+  .ticker-wrap-empty + .hero-section .portrait-panel {
+    min-height: calc(420px + var(--empty-ticker-space));
+  }
 }
 
 /* ── PROJECT ROW HOVER ─────────────────────────── */
