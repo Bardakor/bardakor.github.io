@@ -13,22 +13,14 @@
     "portrait_alt": "Portrait of Liam Abourousse in a white shirt against a light wall",
     "stats": [
       {
-        "num": "2024—26",
-        "label": "AMPHITRITE @Data Engineer / Product Engineer"
-      },
-      {
         "num": "#1",
-        "label": "AT KPMG HACKATHON",
-        "sublabel": "Won against 100 teams"
-      },
-      {
-        "num": "985 / 990",
-        "label": "TOEIC"
+        "label": "KPMG HACKATHON · 2026",
+        "sublabel": "Won against 100+ teams · 350 engineering students"
       }
     ]
   },
   "philosophy": {
-    "eyebrow": "Mémoire Problematic",
+    "eyebrow": "Thesis Problematic",
     "headline_1": "Prototype",
     "headline_2": "To Service.",
     "body": "How can a junior engineer, augmented by generative AI but bounded by human validation, take a maritime data product - the Voyage Report - from a demonstrable prototype to a production-operated service without degrading quality or security?",
@@ -45,54 +37,54 @@
     {
       "num": "01",
       "title": "Voyage Report",
-      "subtitle": "MARITIME DATA PRODUCT FROM DEMO TO OPERATED SERVICE",
-      "tags": ["Python", "PDF", "Scheduling", "Quality"],
-      "desc": "Productionized a weather-routing report into a server-generated PDF service with a configuration wizard, recurring sends, admin monitoring, and access-control hardening.",
+      "subtitle": "SERVER-SIDE REPORTING, SCHEDULING & PRODUCTION OPERATIONS",
+      "tags": ["Python / FastAPI", "PDF Automation", "Workflow Scheduling", "Observability & RBAC"],
+      "desc": "Took a weather-routing report from demonstrable prototype to operated service. Built the Python backend for server-side PDF generation, the configuration wizard, and recurring delivery, then added validation, access controls, admin monitoring, traceability, and recovery paths so operations teams could run it reliably.",
       "accent": "blue",
       "href": ""
     },
     {
       "num": "02",
       "title": "Voyage Insights",
-      "subtitle": "FILE INGESTION, KPIS, DASHBOARDS, ANALYTICAL EXPORTS",
-      "tags": ["Python", "Excel/CSV", "KPIs", "SaaS"],
-      "desc": "Built product workflows around voyage files: column mapping, business enrichment, KPI computation, dashboards, analytical exports, and automated reporting for non-technical users.",
+      "subtitle": "MULTI-SOURCE MARITIME ANALYTICS & AUTOMATED REPORTING",
+      "tags": ["ETL / ELT", "AIS & Metocean", "RAG Enrichment", "KPIs & Reporting"],
+      "desc": "Built the end-to-end workflow for ingesting and mapping Excel/CSV voyage files, joining them with AIS and metocean data from APIs, applying analytical models and RAG enrichment, and producing validated KPIs, dashboards, exports, and PDF reports for non-technical operational users.",
       "accent": "red",
       "href": ""
     },
     {
       "num": "03",
       "title": "Maritime Analysis",
-      "subtitle": "APIS, WEATHER-OCEAN ENRICHMENT, OPERATIONAL REPORTING",
-      "tags": ["APIs", "ETL", "AIS", "Weather"],
-      "desc": "Combined multi-source AIS, navigation history, metocean data, and vessel-performance signals into simple indicators for performance, delay, route consistency, and forecast quality.",
+      "subtitle": "VESSEL TIME-SERIES, SPATIOTEMPORAL ANALYTICS & FORECAST VALIDATION",
+      "tags": ["Time Series", "Spatiotemporal Data", "Anomaly Detection", "Forecast Validation"],
+      "desc": "Engineered pipelines across AIS, navigation history, weather-ocean conditions, and vessel-performance signals: ingestion, normalization, joins, quality controls, enrichment, and anomaly detection. Used the resulting datasets to analyze ETA, energy consumption, forecast-versus-actual performance, calibration, route consistency, and operational deviations.",
       "accent": "yellow",
       "href": ""
     },
     {
       "num": "04",
       "title": "KP:AI",
-      "subtitle": "KPMG FRANCE INTELLIGENCIA HACKATHON WINNING PROJECT",
-      "tags": ["AI", "Supply Chain", "Digital Twin", "Product"],
-      "desc": "Won against more than 100 teams and 350 engineering students with a decision-support digital twin for supply-chain scenarios: cost, lead-time, carbon, and executive reporting.",
+      "subtitle": "KPMG INTELLIGENCIA 2026 — #1 SUPPLY-CHAIN DIGITAL TWIN",
+      "tags": ["Supply Chain", "Digital Twin", "Scenario Simulation", "Optimization"],
+      "desc": "Designed a decision-support digital twin that lets users simulate supply-chain scenarios and compare trade-offs across cost, lead time, and carbon emissions, with clear outputs for executive decision-making.",
       "accent": "black",
       "href": ""
     }
   ],
   "experience": [
     {
-      "years": "NOV 2024 — AUG 2026",
-      "role": "Software / Data Engineer",
+      "years": "NOV 2024 — OCT 2026",
+      "role": "Software, Data & AI Engineer",
       "org": "Amphitrite",
-      "subtitle": "Maritime DeepTech · Ecole Polytechnique · Alternance finale",
-      "desc": "Final-year work-study role across Python backend, data engineering, SaaS product delivery, and applied AI. Built REST APIs, production data workflows, internal tooling, scheduled tasks, dashboards, exports, and reporting flows for operational teams and enterprise clients."
+      "subtitle": "Maritime DeepTech · École Polytechnique · Final-year apprenticeship",
+      "desc": "Owned the full data-product lifecycle across discovery, functional scoping, technical design, development, testing, deployment, production monitoring, and iteration. Built Python backends and REST APIs; multi-source AIS, navigation, metocean, and vessel-performance pipelines; time-series and spatiotemporal analytics; and GenAI workflows using semantic extraction, hybrid search, RAG, and structured outputs. Delivered internal Next.js, Supabase, and SQL tooling and industrialized services with Docker, CI/CD, access controls, monitoring, and traceability for a SaaS platform used by CMA CGM, SUBSEA7, and Orange Marine."
     },
     {
-      "years": "2021 — 2026",
+      "years": "SEP 2021 — JUL 2026",
       "role": "Engineering Degree",
-      "org": "EFREI Paris Panthéon-Assas",
-      "subtitle": "Data Engineering · AI · Distributed Systems · Cloud",
-      "desc": "Five-year engineering program with specialization in data engineering, artificial intelligence, distributed systems, and cloud infrastructure. French native, English C1, TOEIC 985/990."
+      "org": "EFREI Paris",
+      "subtitle": "Data Engineering specialization",
+      "desc": "Five-year engineering degree covering software engineering, data architecture, machine learning, cloud computing, distributed systems, and data-application development. Final thesis: From prototype to production service — delivering a maritime data product end to end with generative AI."
     }
   ],
   "skills": {
@@ -117,25 +109,24 @@
         "color": "none",
         "list": "TypeScript, JavaScript, Next.js, Vue, Angular, admin UX, LLMs, RAG, embeddings, evaluation"
       }
-    ],
-    "marquee": "PYTHON / FASTAPI / SQL / SUPABASE / NEXT.JS / ETL / AIS / PDF REPORTING / RAG / DOCKER / "
+    ]
   },
   "recognition": [
     {
       "org": "AMPHITRITE",
-      "award": "Voyage Report: prototype converted into operated production service"
+      "award": "End-to-end data products for CMA CGM, SUBSEA7, and Orange Marine"
     },
     {
       "org": "KPMG FRANCE",
-      "award": "KP:AI hackathon winner among 100+ teams and 350 students"
+      "award": "KP:AI — #1 at IntelligencIA 2026 · 100+ teams · 350 engineering students"
     },
     {
       "org": "EFREI",
-      "award": "Engineering degree, Data Engineering, AI, distributed systems, cloud"
+      "award": "Engineering degree · Data Engineering specialization · 2026"
     },
     {
       "org": "LANGUAGES",
-      "award": "French native, English C1, TOEIC 985/990"
+      "award": "French and English native · Arabic fluent"
     }
   ],
   "articles": [
@@ -151,25 +142,25 @@
     },
     {
       "kind": "CV FR",
-      "title": "INGENIEUR LOGICIEL — PYTHON, PRODUITS DATA, SAAS B2B",
-      "href": "CV_SOFT.pdf"
+      "title": "SOFTWARE, DATA & AI ENGINEER — PYTHON, GENAI & DATA PRODUCTS",
+      "href": "CV_SIA.pdf"
     },
     {
       "kind": "GITHUB",
-      "title": "BARADKOR — CODE, EXPERIMENTS, PRODUCT ENGINEERING",
+      "title": "BARDAKOR — CODE, EXPERIMENTS, PRODUCT ENGINEERING",
       "href": "https://github.com/Bardakor"
     },
     {
       "kind": "LINKEDIN",
-      "title": "LIAM ABOUROUSSE — PARIS, SOFTWARE / DATA ENGINEER",
-      "href": "https://www.linkedin.com/in/liam-abourousse-a216761b8/"
+      "title": "LIAM ABOUROUSSE — SOFTWARE, DATA & AI ENGINEER",
+      "href": "https://www.linkedin.com/in/liam-abourousse/"
     }
   ],
   "contact": {
     "email": "liam.abourousse@efrei.net",
     "phone": "+33607889056",
     "github": "https://github.com/Bardakor",
-    "linkedin": "https://www.linkedin.com/in/liam-abourousse-a216761b8/",
+    "linkedin": "https://www.linkedin.com/in/liam-abourousse/",
     "cv_en": "CV_SOFT_EN.pdf"
   },
   "footer": {

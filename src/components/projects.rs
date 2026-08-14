@@ -10,13 +10,13 @@ fn project_row(p: content::Project) -> impl IntoView {
             <h3 class="serif-huge font-serif text-[clamp(2.5rem,5vw,4.5rem)] font-black leading-none tracking-normal">{p.title}</h3>
             <span class="text-[0.6rem] tracking-normal text-muted">{p.subtitle}</span>
         </div>
-        <div class="hidden md:flex md:col-span-3 p-[clamp(16px,2.5vw,32px)] flex-col justify-center gap-2 border-r">
+        <div class="hidden md:flex md:col-span-3 p-[clamp(16px,2.5vw,32px)] flex-col justify-center border-r">
+            <p class="text-[0.8rem] text-muted leading-[1.7]">{p.desc}</p>
+        </div>
+        <div class="hidden md:flex md:col-span-3 p-[clamp(16px,2.5vw,32px)] flex-col justify-center gap-2">
             {p.tags.into_iter().map(|t| view! {
                 <span class="inline-block text-[0.6rem] font-semibold tracking-normal bg-bg-dark text-text-inv py-1 px-2.5 rounded-sm mr-1.5">{t}</span>
             }).collect_view()}
-        </div>
-        <div class="hidden md:flex md:col-span-3 p-[clamp(16px,2.5vw,32px)] flex-col justify-center">
-            <p class="text-[0.8rem] text-muted leading-[1.7]">{p.desc}</p>
         </div>
     };
 

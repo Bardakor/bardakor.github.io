@@ -13,8 +13,8 @@ pub fn Hero() -> impl IntoView {
             <div class="hidden md:flex md:col-span-2 p-[clamp(16px,2.5vw,32px)] flex-col justify-center border-r">
                 <p class="font-sans text-[0.6rem] font-medium tracking-normal uppercase text-muted [writing-mode:vertical-rl] [text-orientation:mixed]">{c.meta.edition}</p>
             </div>
-            <div class="col-span-full md:col-span-6 p-[clamp(32px,5vw,80px)] flex flex-col justify-center border-r">
-                <h1 class="hero-title font-serif text-[clamp(3rem,8vw,7.5rem)] font-black leading-[0.95] tracking-normal">
+            <div class="col-span-full md:col-span-6 min-w-0 p-[clamp(32px,5vw,80px)] flex flex-col justify-center border-r">
+                <h1 class="hero-title font-serif text-[clamp(2rem,8.5vw,7.5rem)] font-black leading-[0.95] tracking-normal">
                     <span class="line">{h.headline_1}</span>
                     <span class="line italic">{h.headline_2}</span>
                 </h1>
@@ -33,15 +33,18 @@ pub fn Hero() -> impl IntoView {
                         "Paris // Software Engineer // Maritime data"
                     </figcaption>
                 </figure>
-                <div class="hero-stats grid grid-cols-3 md:grid-cols-1 shrink-0">
+                <div class="hero-stats shrink-0">
                     {stats.into_iter().map(|s| {
                         let has_sub = !s.sublabel.is_empty();
                         view! {
-                            <div class="stat-block flex flex-col justify-center p-[clamp(16px,2.5vw,32px)] gap-1 border-r last:border-r-0 md:border-r-0 md:border-b md:last:border-b-0 min-h-[88px]">
-                                <span class="font-serif text-[clamp(1.5rem,3vw,2.8rem)] font-black text-red leading-none">{s.num}</span>
-                                <span class="text-[0.58rem] tracking-normal text-muted uppercase leading-snug">{s.label}</span>
+                            <div class="stat-block flex flex-col justify-center gap-2 p-[clamp(16px,2.5vw,32px)]">
+                                <p class="font-serif text-[clamp(2rem,4vw,3.2rem)] font-black text-red leading-[0.9] tracking-normal">
+                                    <span class="whitespace-nowrap">{s.num}</span>
+                                    " "
+                                    {s.label}
+                                </p>
                                 {has_sub.then(|| view! {
-                                    <span class="text-[0.52rem] tracking-normal text-muted/80 normal-case leading-snug mt-0.5">{s.sublabel}</span>
+                                    <span class="text-[0.55rem] tracking-normal text-muted/80 normal-case leading-snug">{s.sublabel}</span>
                                 })}
                             </div>
                         }

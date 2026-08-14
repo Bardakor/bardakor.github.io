@@ -39,8 +39,8 @@ fn App() -> impl IntoView {
     let pdf_preview = provide_pdf_preview();
 
     view! {
-        <Title text="Liam Abourousse — Software / Data Engineer" />
-        <Meta name="description" content="Liam Abourousse — Paris-based Software / Data Engineer building Python backends, data products, and B2B SaaS tooling for maritime operations." />
+        <Title text="Liam Abourousse — Software, Data & AI Engineer" />
+        <Meta name="description" content="Liam Abourousse — Paris-based Software, Data & AI Engineer delivering Python backends, multi-source pipelines, analytics, and GenAI products from scope to production." />
 
         <Splash />
         <PdfPreviewModal handle=pdf_preview />

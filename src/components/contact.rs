@@ -16,7 +16,7 @@ pub fn Contact() -> impl IntoView {
         <footer class="contact-section" id="contact">
             <div class="grid grid-cols-1 md:grid-cols-12 border-b">
                 <div class="col-span-full p-[clamp(32px,5vw,80px)] flex flex-col items-center justify-center bg-bg-dark text-white contact-hero">
-                    <h2 class="hero-title font-serif text-[clamp(3rem,8vw,7.5rem)] font-black leading-[0.95] tracking-normal text-center text-white">
+                    <h2 class="hero-title font-serif text-[clamp(2rem,8.5vw,7.5rem)] font-black leading-[0.95] tracking-normal text-center text-white">
                         "SHIP DATA"<br /><span class="italic">"THAT WORKS."</span>
                     </h2>
                 </div>

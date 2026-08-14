@@ -74,7 +74,6 @@ pub struct SkillBucket {
 #[derive(Deserialize, Clone)]
 pub struct Skills {
     pub buckets: Vec<SkillBucket>,
-    pub marquee: String,
 }
 
 #[derive(Deserialize, Clone)]
