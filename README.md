@@ -20,7 +20,7 @@ Static assets live in `public/`:
 
 - `liam-portrait-white.jpg`
 - `liam-portrait-black.jpg`
-- `CV_SIA.pdf`
+- `CV_SOFT.pdf`
 - `CV_SOFT_EN.pdf`
 - `Memoire_Liam_Abourousse.pdf`
 - `og-image.jpg`

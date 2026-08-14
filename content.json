@@ -13,8 +13,8 @@
     "portrait_alt": "Portrait of Liam Abourousse in a white shirt against a light wall",
     "stats": [
       {
-        "num": "#1",
-        "label": "KPMG HACKATHON · 2026",
+        "num": "#1 KPMG",
+        "label": "HACKATHON — 2026",
         "sublabel": "Won against 100+ teams · 350 engineering students"
       }
     ]
@@ -143,7 +143,7 @@
     {
       "kind": "CV FR",
       "title": "SOFTWARE, DATA & AI ENGINEER — PYTHON, GENAI & DATA PRODUCTS",
-      "href": "CV_SIA.pdf"
+      "href": "CV_SOFT.pdf"
     },
     {
       "kind": "GITHUB",
