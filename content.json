@@ -45,6 +45,15 @@
     },
     {
       "num": "02",
+      "title": "Clausebound",
+      "subtitle": "PERSONAL PROJECT — AUDITABLE AI FOR INSURANCE CLAIMS",
+      "tags": ["Python / FastAPI", "React / TypeScript", "AI Agents", "Evaluation"],
+      "desc": "An experimental claims workflow where an AI agent reads the invoice but cannot decide anything. Versioned rules set the amount, every euro points to a clause, and a person signs. Open source, with invented data and an evaluation that shows its failures.",
+      "accent": "red",
+      "href": "clausebound.html"
+    },
+    {
+      "num": "03",
       "title": "Voyage Insights",
       "subtitle": "MULTI-SOURCE MARITIME ANALYTICS & AUTOMATED REPORTING",
       "tags": ["ETL / ELT", "AIS & Metocean", "RAG Enrichment", "KPIs & Reporting"],
@@ -53,7 +62,7 @@
       "href": ""
     },
     {
-      "num": "03",
+      "num": "04",
       "title": "Maritime Analysis",
       "subtitle": "VESSEL TIME-SERIES, SPATIOTEMPORAL ANALYTICS & FORECAST VALIDATION",
       "tags": ["Time Series", "Spatiotemporal Data", "Anomaly Detection", "Forecast Validation"],
@@ -62,7 +71,7 @@
       "href": ""
     },
     {
-      "num": "04",
+      "num": "05",
       "title": "KP:AI",
       "subtitle": "KPMG INTELLIGENCIA 2026 — #1 SUPPLY-CHAIN DIGITAL TWIN",
       "tags": ["Supply Chain", "Digital Twin", "Scenario Simulation", "Optimization"],
