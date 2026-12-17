@@ -45,6 +45,15 @@
     },
     {
       "num": "02",
+      "title": "Tallyclerk",
+      "subtitle": "PERSONAL PROJECT — CHECKING WHAT A COMPUTER-USE AGENT DID",
+      "tags": ["Python / FastAPI", "React / TypeScript", "Computer-Use Agents", "Evaluation"],
+      "desc": "An agent works in old screens and says it is done. Tallyclerk reads each form before it is sent, then counts in the database what really changed. Open source, with an invented freight forwarder and every run open to replay, failures included.",
+      "accent": "yellow",
+      "href": "tallyclerk.html"
+    },
+    {
+      "num": "03",
       "title": "Clausebound",
       "subtitle": "PERSONAL PROJECT — AUDITABLE AI FOR INSURANCE CLAIMS",
       "tags": ["Python / FastAPI", "React / TypeScript", "AI Agents", "Evaluation"],
@@ -53,7 +62,7 @@
       "href": "clausebound.html"
     },
     {
-      "num": "03",
+      "num": "04",
       "title": "Voyage Insights",
       "subtitle": "MULTI-SOURCE MARITIME ANALYTICS & AUTOMATED REPORTING",
       "tags": ["ETL / ELT", "AIS & Metocean", "RAG Enrichment", "KPIs & Reporting"],
@@ -62,7 +71,7 @@
       "href": ""
     },
     {
-      "num": "04",
+      "num": "05",
       "title": "Maritime Analysis",
       "subtitle": "VESSEL TIME-SERIES, SPATIOTEMPORAL ANALYTICS & FORECAST VALIDATION",
       "tags": ["Time Series", "Spatiotemporal Data", "Anomaly Detection", "Forecast Validation"],
@@ -71,7 +80,7 @@
       "href": ""
     },
     {
-      "num": "05",
+      "num": "06",
       "title": "KP:AI",
       "subtitle": "KPMG INTELLIGENCIA 2026 — #1 SUPPLY-CHAIN DIGITAL TWIN",
       "tags": ["Supply Chain", "Digital Twin", "Scenario Simulation", "Optimization"],
