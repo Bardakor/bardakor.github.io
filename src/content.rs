@@ -31,6 +31,7 @@ pub struct Hero {
     pub body: String,
     pub portrait: String,
     pub portrait_alt: String,
+    pub caption: String,
     pub stats: Vec<Stat>,
 }
 
@@ -52,6 +53,9 @@ pub struct Project {
     pub desc: String,
     pub accent: String,
     pub href: String,
+    /// Visible link label, so the row reads as a link without hover (touch screens).
+    #[serde(default)]
+    pub cta: String,
 }
 
 #[derive(Deserialize, Clone)]

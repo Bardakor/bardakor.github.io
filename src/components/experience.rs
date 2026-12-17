@@ -16,7 +16,7 @@ pub fn Experience() -> impl IntoView {
             {entries.into_iter().map(|e| {
                 let has_sub = !e.subtitle.is_empty();
                 view! {
-                    <div class="cv-row grid grid-cols-1 md:grid-cols-12 border-b hover-target">
+                    <div class="cv-row grid grid-cols-1 md:grid-cols-12 border-b">
                         <div class="md:col-span-2 p-[clamp(16px,2.5vw,32px)] flex flex-col justify-center md:border-r font-sans text-[0.7rem] font-semibold tracking-normal text-red">{e.years}</div>
                         <div class="md:col-span-4 p-[clamp(16px,2.5vw,32px)] flex flex-col justify-center md:border-r gap-1">
                             <h4 class="font-serif text-[clamp(1rem,1.5vw,1.3rem)] font-bold">{e.role}</h4>

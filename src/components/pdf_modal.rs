@@ -109,3 +109,28 @@ pub fn PdfPreviewModal(handle: PdfPreviewHandle) -> impl IntoView {
 pub fn is_pdf_href(href: &str) -> bool {
     href.to_ascii_lowercase().ends_with(".pdf")
 }
+
+/// Click handler for a real `<a href="….pdf" target="_blank">` link.
+///
+/// A plain click with a mouse opens the in-page preview. Touch screens keep the
+/// link's default and open the PDF itself, since mobile browsers download a PDF
+/// shown in an iframe or render only its first page. Modifier clicks (new tab,
+/// download) are left to the browser.
+pub fn preview_on_click(
+    preview: PdfPreviewHandle,
+    href: String,
+    title: String,
+) -> impl FnMut(web_sys::MouseEvent) + 'static {
+    move |ev: web_sys::MouseEvent| {
+        if ev.button() != 0 || ev.meta_key() || ev.ctrl_key() || ev.shift_key() || ev.alt_key() {
+            return;
+        }
+        let fine_pointer = web_sys::window()
+            .and_then(|w| w.match_media("(hover: hover) and (pointer: fine)").ok().flatten())
+            .is_some_and(|mq| mq.matches());
+        if fine_pointer {
+            ev.prevent_default();
+            preview.show(href.clone(), title.clone());
+        }
+    }
+}

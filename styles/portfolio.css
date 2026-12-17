@@ -211,25 +211,6 @@
   transition: color 0.3s ease;
 }
 
-/* ── CV ROW HOVER ──────────────────────────────── */
-.cv-row {
-  transition: background 0.3s ease, padding-left 0.3s cubic-bezier(0.16, 1, 0.3, 1);
-}
-
-.cv-row:hover {
-  background: rgba(0, 0, 0, 0.02);
-  padding-left: 8px;
-}
-
-/* ── REC ITEM HOVER ────────────────────────────── */
-.rec-item {
-  transition: padding-left 0.3s cubic-bezier(0.16, 1, 0.3, 1);
-}
-
-.rec-item:hover {
-  padding-left: 12px;
-}
-
 /* ── ARTICLE ROW HOVER ─────────────────────────── */
 .article-row {
   transition: background 0.3s ease;
@@ -441,18 +422,3 @@ body.pdf-modal-open {
   background: #fff;
 }
 
-button.article-row {
-  background: transparent;
-  border: 0;
-  border-bottom: 1px solid var(--color-border, rgba(20, 20, 18, 0.12));
-  color: inherit;
-  cursor: pointer;
-}
-
-button.contact-link {
-  background: transparent;
-  border: none;
-  color: inherit;
-  cursor: pointer;
-  width: 100%;
-}

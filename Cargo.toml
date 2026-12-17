@@ -15,9 +15,10 @@ serde_json               = "1"
 
 [dependencies.web-sys]
 version  = "0.3"
-features = ["Window"]
-# All cursor/rAF/DOM work is done inside wasm_bindgen inline_js blocks in gsap.rs,
-# so we only need Window for set_timeout_with_callback_and_timeout_and_arguments_0.
+features = ["Window", "MediaQueryList", "MouseEvent"]
+# All cursor/rAF/DOM work is done inside wasm_bindgen inline_js blocks in gsap.rs.
+# Window: set_timeout_with_callback_and_timeout_and_arguments_0 and match_media.
+# MediaQueryList + MouseEvent: PDF links preview only on a fine pointer (pdf_modal.rs).
 
 [profile.release]
 opt-level     = "z"
