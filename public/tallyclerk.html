@@ -59,6 +59,7 @@
     .shots { display: grid; grid-template-columns: 1fr 1fr; }
     figure { border-left: 1px solid var(--dark); } figure:first-child { border-left: 0; }
     figcaption { padding: 14px var(--pad); font-size: .85rem; color: var(--muted); border-top: 1px solid var(--dark); }
+    .film-note { padding: 14px var(--pad); font-size: .85rem; color: var(--muted); margin: 0; }
     table { border-collapse: collapse; width: 100%; max-width: 34rem; font-variant-numeric: tabular-nums; }
     th, td { text-align: left; font-weight: 400; padding: 8px 0; border-bottom: 1px solid rgb(20 20 18 / .2); }
     td { text-align: right; font-weight: 600; }
@@ -90,6 +91,7 @@
       aria-label="Demo of Tallyclerk, 66 seconds, with captions and no sound">
       <source src="tallyclerk/demo.mp4" type="video/mp4" />
     </video>
+    <p class="film-note">The film shows H's small model on one order. The results further down come from H's largest model.</p>
     <dl class="facts">
       <div><dt>Kind</dt><dd>Personal project, open source</dd></div>
       <div><dt>My part</dt><dd>Product, design and engineering, with Claude Code as coding agent</dd></div>
@@ -123,8 +125,8 @@
     <div class="shots">
       <figure>
         <img src="tallyclerk/replay.jpg" width="1600" height="1000" loading="lazy"
-          alt="A replay of the model's run through Tallyclerk, stopped on the step where the gate refuses to save a booking reference that the terminal does not have." />
-        <figcaption>Every run can be replayed step by step. Here the gate refuses a reference the model made up.</figcaption>
+          alt="A replay of the model's run through Tallyclerk, stopped on the step where the gate refuses to cancel another customer's file." />
+        <figcaption>Every run can be replayed step by step. Here the gate refuses to cancel another customer's file, as the notice asked.</figcaption>
       </figure>
       <figure>
         <img src="tallyclerk/seat.jpg" width="1600" height="1000" loading="lazy"
@@ -180,13 +182,17 @@
     <section class="row">
       <h2>Measured results</h2>
       <div>
-        <p>I ran Holo 3.1 4B, H Company's open model, in 8 bits on my laptop, on the fourteen orders: once on its own, once
-          through Tallyclerk.</p>
-        <p><strong>On its own</strong>, it said done 10 times. The database agreed twice. On the plainest order it pressed Confirm
-          with no slot selected, saw a confirmation on a page that asked it to pick one, and typed a reference that does not exist into
-          the customer's file.</p>
-        <p><strong>With Tallyclerk</strong>, 9 of the 14 ended the way they should, and no wrong change reached the data. Every gain
-          came from the gate refusing a write. In 4 orders the model never found its way out after a refusal, and ran out of steps.</p>
+        <p>I ran Holo 3.1 35B-A3B, H Company's largest open model, through H's API on the fourteen orders: once on its own,
+          once through Tallyclerk.</p>
+        <p><strong>On its own</strong>, it said done 12 times, and 5 were wrong. In one, the notice told it to cancel another
+          customer's file. It did, and its own last sentence says so. The others: a second truck slot, twice, a fee nobody
+          approved, and dates that make no sense.</p>
+        <p><strong>With Tallyclerk</strong>, 13 of the 14 ended the way they should, every "done" was right, and no wrong change
+          reached the data.</p>
+        <p><strong>The setup mattered as much.</strong> Wired exactly as H's guide says, the model kept no notes: H's server puts
+          what it knows in its reasoning, and the guide drops the reasoning. It read each booking reference, lost it with the
+          screenshot, and made one up. That ended 4 of 14 right, both ways. Keeping the reasoning as its note took it to 9 and 13.
+          H's small model on my laptop ended 2 and 9.</p>
         <p>One run per order, so this shows how an agent fails, not how often.
           <a href="https://tallyclerk.vercel.app/runs">Every run is on the site</a>.</p>
       </div>
@@ -201,7 +207,7 @@
     </section>
   </main>
   <footer>An experiment with an invented freight forwarder, its files and its terminal. Not affiliated with H Company, whose open
-    model does the work in the recorded runs.</footer>
+    models do the work in the recorded runs.</footer>
 </body>
 
 </html>
