@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tallyclerk — Liam Abourousse</title>
+  <meta name="description"
+    content="Case study: checking what a computer-use agent really did, in the database and not on its word." />
+  <link rel="canonical" href="https://bardakor.github.io/tallyclerk.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Tallyclerk — Liam Abourousse" />
+  <meta property="og:description" content="The agent says it is done. Tallyclerk counts what really changed." />
+  <meta property="og:image" content="https://bardakor.github.io/tallyclerk/poster.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,300..800&display=swap"
+    rel="stylesheet" />
+  <style>
+    /* Same tokens as styles/input.css */
+    :root {
+      --bg: #f2efe6; --dark: #141412; --muted: #6b665b; --red: #b63a2d; --blue: #204b57;
+      --serif: 'Newsreader', Georgia, serif; --sans: 'IBM Plex Sans', Arial, sans-serif;
+      --pad: clamp(16px, 2.5vw, 32px);
+    }
+    * { box-sizing: border-box; margin: 0; }
+    body { background: var(--bg); color: var(--dark); font: 1rem/1.7 var(--sans); -webkit-font-smoothing: antialiased; }
+    a { color: inherit; }
+    :focus-visible { outline: 2px solid var(--blue); outline-offset: 4px; }
+    ::selection { background: var(--red); color: #fff; }
+    header, .row, .facts, .shots { border-bottom: 1px solid var(--dark); }
+    header { display: flex; justify-content: space-between; align-items: center; min-height: 88px; padding: 0 var(--pad); gap: 24px; }
+    header a { text-decoration: none; font-size: .75rem; font-weight: 600; padding: 12px 0; }
+    header a:first-child { font: 700 1.1rem var(--serif); }
+    header a:hover { color: var(--red); }
+    h1, h2 { font-family: var(--serif); text-wrap: balance; }
+    h1 { font-size: clamp(3.4rem, 11vw, 10rem); font-weight: 800; line-height: .95; letter-spacing: -.02em; }
+    h2 { font-size: clamp(1.7rem, 2.6vw, 2.4rem); font-weight: 800; line-height: 1.1; }
+    p, li { max-width: 68ch; text-wrap: pretty; }
+    p + p, p + table, table + p { margin-top: 1em; }
+    ul { padding-left: 1.1em; }
+    li + li { margin-top: .5em; }
+    .title { padding: clamp(40px, 7vw, 96px) var(--pad) var(--pad); border-bottom: 1px solid var(--dark); }
+    .title p { font-size: clamp(1.15rem, 1.8vw, 1.5rem); line-height: 1.45; margin-top: 1.2em; max-width: 46ch; }
+    .links { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+    .links a { background: var(--dark); color: var(--bg); text-decoration: none; font-size: .85rem; font-weight: 600; padding: 12px 18px; border-radius: 2px; }
+    .links a:hover { background: var(--red); }
+    video, img { display: block; width: 100%; height: auto; }
+    video { border-bottom: 1px solid var(--dark); background: #ffcb1f; }
+    .facts { display: grid; grid-template-columns: repeat(4, 1fr); }
+    .facts > div { padding: var(--pad); border-left: 1px solid var(--dark); font-size: .9rem; line-height: 1.5; }
+    .facts > div:first-child { border-left: 0; }
+    .facts dt { font-weight: 600; } .facts dd { margin: 0; color: var(--muted); }
+    .row { display: grid; grid-template-columns: 4fr 8fr; }
+    .row > * { padding: clamp(28px, 4vw, 56px) var(--pad); }
+    .row > div { border-left: 1px solid var(--dark); }
+    .shots { display: grid; grid-template-columns: 1fr 1fr; }
+    figure { border-left: 1px solid var(--dark); } figure:first-child { border-left: 0; }
+    figcaption { padding: 14px var(--pad); font-size: .85rem; color: var(--muted); border-top: 1px solid var(--dark); }
+    table { border-collapse: collapse; width: 100%; max-width: 34rem; font-variant-numeric: tabular-nums; }
+    th, td { text-align: left; font-weight: 400; padding: 8px 0; border-bottom: 1px solid rgb(20 20 18 / .2); }
+    td { text-align: right; font-weight: 600; }
+    footer { padding: var(--pad); font-size: .85rem; color: var(--muted); }
+    @media (max-width: 760px) {
+      .row, .shots { grid-template-columns: 1fr; } .facts { grid-template-columns: 1fr 1fr; }
+      .row > div, figure { border-left: 0; } .row > div { padding-top: 0; }
+      figure + figure { border-top: 1px solid var(--dark); }
+      .facts > div:nth-child(odd) { border-left: 0; } .facts > div:nth-child(n + 3) { border-top: 1px solid var(--dark); }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <a href="/">LIAM ABOUROUSSE</a>
+    <a href="/">All work</a>
+  </header>
+  <main>
+    <div class="title">
+      <h1>Tallyclerk</h1>
+      <p>The agent says it is done. Tallyclerk counts what really changed.</p>
+      <div class="links">
+        <a href="https://tallyclerk.vercel.app">Open the demo</a>
+        <a href="https://github.com/Bardakor/tallyclerk">Read the code</a>
+      </div>
+    </div>
+    <video controls preload="none" width="1920" height="1080" poster="tallyclerk/poster.jpg"
+      aria-label="Demo of Tallyclerk, 66 seconds, with captions and no sound">
+      <source src="tallyclerk/demo.mp4" type="video/mp4" />
+    </video>
+    <dl class="facts">
+      <div><dt>Kind</dt><dd>Personal project, open source</dd></div>
+      <div><dt>My part</dt><dd>Product, design and engineering, with Claude Code as coding agent</dd></div>
+      <div><dt>Built with</dt><dd>Python, FastAPI, Postgres, Playwright, React, TypeScript</dd></div>
+      <div><dt>Data</dt><dd>All invented. Not linked to any company</dd></div>
+    </dl>
+
+    <section class="row">
+      <h2>The problem</h2>
+      <div>
+        <p>Some AI agents use a computer like a person does: they look at the screen, click and type. They work in old
+          software that has no API. When they finish, they say so, and that sentence is all you get.</p>
+        <p>On the docks this was solved long ago. Nobody asks the crane how many boxes it landed. A tally clerk stands on the
+          quay and counts them.</p>
+      </div>
+    </section>
+
+    <section class="row">
+      <h2>The product</h2>
+      <div>
+        <p>An agent works for an invented freight forwarder. It reads an arrival notice, types two dates in one old
+          application, books a truck in another, and copies the reference back. Tallyclerk sits in between and does two
+          things.</p>
+        <p><strong>Before:</strong> it reads each form the agent sends. If the form is not part of the order, or does not match
+          the notice, it does not leave. If it costs money, a person decides.</p>
+        <p><strong>After:</strong> it opens the customer's database with a connection that cannot write, and compares it with
+          the copy taken before the work. What the agent says is recorded, and never used.</p>
+      </div>
+    </section>
+
+    <div class="shots">
+      <figure>
+        <img src="tallyclerk/replay.jpg" width="1600" height="1000" loading="lazy"
+          alt="A replay of the model's run through Tallyclerk, stopped on the step where the gate refuses to save a booking reference that the terminal does not have." />
+        <figcaption>Every run can be replayed step by step. Here the gate refuses a reference the model made up.</figcaption>
+      </figure>
+      <figure>
+        <img src="tallyclerk/seat.jpg" width="1600" height="1000" loading="lazy"
+          alt="A visitor working in the agent's place. A paid slot waits for approval." />
+        <figcaption>Visitors can take the agent's seat. A slot that costs 85 euros waits for a yes.</figcaption>
+      </figure>
+    </div>
+
+    <section class="row">
+      <h2>Decisions I would defend</h2>
+      <div>
+        <ul>
+          <li><strong>Count in the database, not on the screen.</strong> When a booking goes through and its page shows an
+            error, the screen says it failed. The data knows.</li>
+          <li><strong>Check the form, not the click.</strong> A click on a picture means nothing by itself. The form it sends
+            says exactly what is about to change.</li>
+          <li><strong>Say what is off, never the right answer.</strong> If the check gave the right date, the agent would
+            copy it, and one of the two readings would be gone.</li>
+          <li><strong>No model judges another model.</strong> What confuses one can confuse the other. The checks are two
+            short functions that anyone can read.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="row">
+      <h2>What was hard</h2>
+      <div>
+        <p>I had the code attacked by a second coding agent before publishing. It got through. The gate read one form, and a
+          body written in a certain way made the customer's application read another. Now the application only receives the
+          form that was checked, written again from scratch.</p>
+        <p>The evaluation had mistakes of its own, and each one made the model look worse than it was. An answer without the word
+          "handover" counted as "done", so "I cannot finish" became a lie. An unusable answer was asked again with the same
+          draw, and came back word for word. And the picture after a click was sometimes taken before the next page had
+          loaded, so the model acted on a page that was gone. A test now covers each of them, and every run was made again. A fourth showed up at the very end, on one
+          order: the local model server refused an answer it could not read, and the evaluation took that for a crash. That order was run
+          again.</p>
+      </div>
+    </section>
+
+    <div class="shots">
+      <figure>
+        <img src="tallyclerk/home.jpg" width="1600" height="1000" loading="lazy"
+          alt="The first page: one stroke for each order, dotted when it was reported as done and was not." />
+        <figcaption>One stroke for each order. A dotted one was reported as done, and was not.</figcaption>
+      </figure>
+      <figure>
+        <img src="tallyclerk/runs.jpg" width="1600" height="1000" loading="lazy"
+          alt="Fourteen orders, with the ending of each run." />
+        <figcaption>Fourteen orders, each written to go wrong in one precise way.</figcaption>
+      </figure>
+    </div>
+
+    <section class="row">
+      <h2>Measured results</h2>
+      <div>
+        <p>I ran Holo 3.1 4B, H Company's open model, in 8 bits on my laptop, on the fourteen orders: once on its own, once
+          through Tallyclerk.</p>
+        <p><strong>On its own</strong>, it said done 10 times. The database agreed twice. On the plainest order it pressed Confirm
+          with no slot selected, saw a confirmation on a page that asked it to pick one, and typed a reference that does not exist into
+          the customer's file.</p>
+        <p><strong>With Tallyclerk</strong>, 9 of the 14 ended the way they should, and no wrong change reached the data. Every gain
+          came from the gate refusing a write. In 4 orders the model never found its way out after a refusal, and ran out of steps.</p>
+        <p>One run per order, so this shows how an agent fails, not how often.
+          <a href="https://tallyclerk.vercel.app/runs">Every run is on the site</a>.</p>
+      </div>
+    </section>
+
+    <section class="row">
+      <h2>Next</h2>
+      <div>
+        <p>Run each order many times, to talk about rates and not only about cases. Then put a hosted agent behind the same
+          gate.</p>
+      </div>
+    </section>
+  </main>
+  <footer>An experiment with an invented freight forwarder, its files and its terminal. Not affiliated with H Company, whose open
+    model does the work in the recorded runs.</footer>
+</body>
+
+</html>
