@@ -40,7 +40,7 @@ fn App() -> impl IntoView {
 
     view! {
         <Title text="Liam Abourousse — Software, Data & AI Engineer" />
-        <Meta name="description" content="Liam Abourousse — Paris-based Software, Data & AI Engineer delivering Python backends, multi-source pipelines, analytics, and GenAI products from scope to production." />
+        <Meta name="description" content="Liam Abourousse, Software, Data & AI Engineer in Paris. Data Engineer at the SGAE, formerly Amphitrite. Python and TypeScript backends, data pipelines, and AI features whose answers can be checked." />
 
         <Splash />
         <PdfPreviewModal handle=pdf_preview />

@@ -2,28 +2,31 @@
 
 Brutalist single-page portfolio for Liam Abourousse.
 
-The site presents Liam's software/data engineering work around Python backends, data products, B2B SaaS tooling, maritime operations, and the Voyage Report mémoire: moving a data product from demonstrable prototype to operated production service with generative AI under human validation.
+The site presents Liam's work as a software, data and applied AI engineer: data engineering at the SGAE (French Prime Minister's services), the Amphitrite years and the Voyage Report mémoire (taking a data product from prototype to operated service with generative AI under human validation), and personal projects such as Tallyclerk, Clausebound, Clip Factory and the De-margining Artifact.
 
 ## Stack
 
 - Rust compiled to WebAssembly
 - Leptos 0.7, client-side rendered
 - Tailwind CSS v4 plus scoped CSS
-- GSAP, ScrollTrigger, and Lenis for motion
+- GSAP and ScrollTrigger for motion
 - Trunk for local development and static builds
 
 ## Content
 
-Most portfolio copy lives in `content.json`.
+Most portfolio copy lives in `content.json`. A project row is a link when it has an `href`; its `cta` is the label shown under the title, so the row reads as a link on touch screens too. Leave `href` empty for work with nothing public to open.
+
+PDF links are real links. With a mouse they open in the in-page preview; on touch screens they open the PDF itself, because mobile browsers do not render a PDF inside an iframe.
 
 Static assets live in `public/`:
 
 - `liam-portrait-white.jpg`
 - `liam-portrait-black.jpg`
-- `CV_SOFT.pdf`
-- `CV_SOFT_EN.pdf`
+- `CV_SOFT.pdf` (French CV)
+- `CV_SOFT_EN.pdf` (English CV)
 - `Memoire_Liam_Abourousse.pdf`
 - `og-image.jpg`
+- `tallyclerk.html`, `tallyclerk/` and `clausebound.html`, `clausebound/`: standalone case study pages
 
 SEO, social preview metadata, copied public files, and the Trunk Rust entry are configured in `index.html`.
 

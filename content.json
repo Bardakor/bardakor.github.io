@@ -1,21 +1,22 @@
 {
   "meta": {
     "issue": "LIAM ABOUROUSSE — PARIS",
-    "edition": "EDITION 2026 // MARITIME DATA PRODUCTS",
+    "edition": "EDITION 2026 // DATA, SOFTWARE & APPLIED AI",
     "ticker_top": "",
     "ticker_bottom": ""
   },
   "hero": {
     "headline_1": "Data Products",
     "headline_2": "For Operators.",
-    "body": "Software / Data Engineer in Paris building Python backends, APIs, data pipelines, and B2B SaaS tools that turn complex and operational data into decisions: optimization, pricing, capacity, reporting, internal UX, and automation.",
+    "body": "Software engineer in Paris, now Data Engineer at the SGAE (French Prime Minister's services). I build Python and TypeScript backends, data pipelines and AI features whose answers can be checked, from a first request to a running service.",
     "portrait": "liam-portrait-white.jpg",
     "portrait_alt": "Portrait of Liam Abourousse in a white shirt against a light wall",
+    "caption": "Paris // Software & Data Engineer // Applied AI",
     "stats": [
       {
         "num": "#1 KPMG",
         "label": "HACKATHON — 2026",
-        "sublabel": "Won against 100+ teams · 350 engineering students"
+        "sublabel": "First prize ahead of 100+ teams · 350 engineering students"
       }
     ]
   },
@@ -23,7 +24,7 @@
     "eyebrow": "Thesis Problematic",
     "headline_1": "Prototype",
     "headline_2": "To Service.",
-    "body": "How can a junior engineer, augmented by generative AI but bounded by human validation, take a maritime data product - the Voyage Report - from a demonstrable prototype to a production-operated service without degrading quality or security?",
+    "body": "How can a junior engineer, augmented by generative AI but bounded by human validation, take a maritime data product, the Voyage Report, from a demonstrable prototype to a service operated in production without degrading quality or security?",
     "steps": [
       "understand",
       "frame",
@@ -36,73 +37,85 @@
   "projects": [
     {
       "num": "01",
-      "title": "Voyage Report",
-      "subtitle": "SERVER-SIDE REPORTING, SCHEDULING & PRODUCTION OPERATIONS",
-      "tags": ["Python / FastAPI", "PDF Automation", "Workflow Scheduling", "Observability & RBAC"],
-      "desc": "Took a weather-routing report from demonstrable prototype to operated service. Built the Python backend for server-side PDF generation, the configuration wizard, and recurring delivery, then added validation, access controls, admin monitoring, traceability, and recovery paths so operations teams could run it reliably.",
-      "accent": "blue",
-      "href": ""
+      "title": "Tallyclerk",
+      "subtitle": "PERSONAL PROJECT · CHECKING WHAT A COMPUTER USE AGENT DID",
+      "tags": ["Python / FastAPI", "React / TypeScript", "Computer Use Agents", "Evaluation"],
+      "desc": "An agent works in old screens and says it is done. Tallyclerk reads each form before it is sent, then counts in the database what really changed. On H's largest Holo 3.1 model, the agent alone said done 12 times and was wrong 5 times. With the gate, 13 of 14 orders ended right, one run each.",
+      "accent": "yellow",
+      "href": "tallyclerk.html",
+      "cta": "READ THE CASE STUDY →"
     },
     {
       "num": "02",
-      "title": "Tallyclerk",
-      "subtitle": "PERSONAL PROJECT — CHECKING WHAT A COMPUTER-USE AGENT DID",
-      "tags": ["Python / FastAPI", "React / TypeScript", "Computer-Use Agents", "Evaluation"],
-      "desc": "An agent works in old screens and says it is done. Tallyclerk reads each form before it is sent, then counts in the database what really changed. Open source, with an invented freight forwarder and every run open to replay, failures included.",
-      "accent": "yellow",
-      "href": "tallyclerk.html"
+      "title": "Clausebound",
+      "subtitle": "PERSONAL PROJECT · AUDITABLE AI FOR HEALTH INSURANCE CLAIMS",
+      "tags": ["Python / FastAPI", "React / TypeScript", "AI Agents", "Evaluation"],
+      "desc": "A claims workflow where an AI agent reads the invoice but cannot decide anything. Versioned rules set the amount, every euro points to a clause, and a person signs. 42 evaluation cases run on every change, failures published. Open source, on invented data.",
+      "accent": "red",
+      "href": "clausebound.html",
+      "cta": "READ THE CASE STUDY →"
     },
     {
       "num": "03",
-      "title": "Clausebound",
-      "subtitle": "PERSONAL PROJECT — AUDITABLE AI FOR INSURANCE CLAIMS",
-      "tags": ["Python / FastAPI", "React / TypeScript", "AI Agents", "Evaluation"],
-      "desc": "An experimental claims workflow where an AI agent reads the invoice but cannot decide anything. Versioned rules set the amount, every euro points to a clause, and a person signs. Open source, with invented data and an evaluation that shows its failures.",
-      "accent": "red",
-      "href": "clausebound.html"
+      "title": "Voyage Report",
+      "subtitle": "AMPHITRITE · FROM PROTOTYPE TO OPERATED SERVICE",
+      "tags": ["Python / FastAPI", "PDF Automation", "Scheduled Delivery", "Admin & Monitoring"],
+      "desc": "Took a weather routing report from prototype to operated service after a customer dropped its previous provider for it in January 2026. Moved PDF generation from the browser to the server, then built the configuration wizard, recurring delivery that users schedule themselves, and an admin panel to pause, edit and resume sends without a redeploy.",
+      "accent": "blue",
+      "href": "Memoire_Liam_Abourousse.pdf",
+      "cta": "READ THE THESIS (FR) ↗"
     },
     {
       "num": "04",
-      "title": "Voyage Insights",
-      "subtitle": "MULTI-SOURCE MARITIME ANALYTICS & AUTOMATED REPORTING",
-      "tags": ["ETL / ELT", "AIS & Metocean", "RAG Enrichment", "KPIs & Reporting"],
-      "desc": "Built the end-to-end workflow for ingesting and mapping Excel/CSV voyage files, joining them with AIS and metocean data from APIs, applying analytical models and RAG enrichment, and producing validated KPIs, dashboards, exports, and PDF reports for non-technical operational users.",
-      "accent": "red",
-      "href": ""
+      "title": "Clip Factory",
+      "subtitle": "OPEN SOURCE · LOCAL AI CLIPPING STUDIO",
+      "tags": ["Python / FastAPI", "Next.js", "Local Whisper", "LLM Ranking"],
+      "desc": "Turns long gaming videos into ranked, captioned vertical clips through a nine stage pipeline: local transcription, audio and visual signals, AI ranking, cut and render. Resumable jobs, a hard spending cap, and it still works without any model. Measured cost: $0.28 for a 20 minute video.",
+      "accent": "yellow",
+      "href": "https://github.com/Bardakor/clipfactory",
+      "cta": "CODE ON GITHUB ↗"
     },
     {
       "num": "05",
-      "title": "Maritime Analysis",
-      "subtitle": "VESSEL TIME-SERIES, SPATIOTEMPORAL ANALYTICS & FORECAST VALIDATION",
-      "tags": ["Time Series", "Spatiotemporal Data", "Anomaly Detection", "Forecast Validation"],
-      "desc": "Engineered pipelines across AIS, navigation history, weather-ocean conditions, and vessel-performance signals: ingestion, normalization, joins, quality controls, enrichment, and anomaly detection. Used the resulting datasets to analyze ETA, energy consumption, forecast-versus-actual performance, calibration, route consistency, and operational deviations.",
-      "accent": "yellow",
-      "href": ""
+      "title": "De-margining Artifact",
+      "subtitle": "PUBLISHED RESEARCH CODE · FORECAST EVALUATION",
+      "tags": ["Python", "Statistics", "Pre-registered Study", "Reproducible Research"],
+      "desc": "Tests whether a football forecasting model's edge over bookmakers is real or produced by the method used to remove their margin. One fixed model, four de-margining transforms, predictions committed before the results, evaluated out of sample on 147,177 forecasts.",
+      "accent": "red",
+      "href": "https://github.com/Bardakor/The-De-margining-Artifact",
+      "cta": "PAPER & CODE ON GITHUB ↗"
     },
     {
       "num": "06",
       "title": "KP:AI",
-      "subtitle": "KPMG INTELLIGENCIA 2026 — #1 SUPPLY-CHAIN DIGITAL TWIN",
+      "subtitle": "KPMG INTELLIGENCIA 2026 · FIRST PRIZE, SUPPLY CHAIN DIGITAL TWIN",
       "tags": ["Supply Chain", "Digital Twin", "Scenario Simulation", "Optimization"],
-      "desc": "Designed a decision-support digital twin that lets users simulate supply-chain scenarios and compare trade-offs across cost, lead time, and carbon emissions, with clear outputs for executive decision-making.",
+      "desc": "A decision support digital twin, built in a team, that simulates supply chain scenarios and compares cost, lead time and carbon emissions. First prize ahead of more than 100 teams, presented to KPMG partners.",
       "accent": "black",
       "href": ""
     }
   ],
   "experience": [
     {
-      "years": "NOV 2024 — OCT 2026",
-      "role": "Software, Data & AI Engineer",
-      "org": "Amphitrite",
-      "subtitle": "Maritime DeepTech · École Polytechnique · Final-year apprenticeship",
-      "desc": "Owned the full data-product lifecycle across discovery, functional scoping, technical design, development, testing, deployment, production monitoring, and iteration. Built Python backends and REST APIs; multi-source AIS, navigation, metocean, and vessel-performance pipelines; time-series and spatiotemporal analytics; and GenAI workflows using semantic extraction, hybrid search, RAG, and structured outputs. Delivered internal Next.js, Supabase, and SQL tooling and industrialized services with Docker, CI/CD, access controls, monitoring, and traceability for a SaaS platform used by CMA CGM, SUBSEA7, and Orange Marine."
+      "years": "NOV 2026 TO NOW",
+      "role": "Data Engineer",
+      "org": "SGAE",
+      "subtitle": "Digital tools for European funding policy · French Prime Minister's services",
+      "desc": "Designed and built a decision support application on EU funding: Python and DuckDB pipelines over public data, a Next.js and PostgreSQL application, and automated reports for policy teams. Working with several public operators on the shared data model, exchange formats and interfaces of the system that will manage France's 2028 to 2034 EU funds."
     },
     {
-      "years": "SEP 2021 — JUL 2026",
+      "years": "NOV 2024 TO OCT 2026",
+      "role": "Fullstack Software Engineer",
+      "org": "Amphitrite",
+      "subtitle": "Ocean intelligence startup, Paris · Internship, then full time apprenticeship",
+      "desc": "Took the Voyage Report from prototype to operated service. Built the TypeScript and Node.js APIs behind Ocean Bulletin, a production platform for vessel routing, AIS positions, 14 day ocean forecasts and arrival times used by CMA CGM, Subsea7 and Orange Marine. Shipped LLM features over technical documents and voyage data with cited sources and evaluation loops, a route optimization API reused by two products, and unattended jobs safe to leave alone: persisted schedules, retries, failure tracking and row level security covered by 51 API tests."
+    },
+    {
+      "years": "SEP 2021 TO JUL 2026",
       "role": "Engineering Degree",
       "org": "EFREI Paris",
-      "subtitle": "Data Engineering specialization",
-      "desc": "Five-year engineering degree covering software engineering, data architecture, machine learning, cloud computing, distributed systems, and data-application development. Final thesis: From prototype to production service — delivering a maritime data product end to end with generative AI."
+      "subtitle": "Master's level · Data engineering and distributed systems",
+      "desc": "Software engineering, data architecture, machine learning, cloud computing and distributed systems. Thesis: taking a maritime data product from prototype to production with generative AI, under human validation."
     }
   ],
   "skills": {
@@ -110,67 +123,71 @@
       {
         "title": "BACKEND",
         "color": "blue",
-        "list": "Python, FastAPI, Flask, REST APIs, SQL, modular architecture, tests, documentation"
+        "list": "Python, FastAPI, Flask, TypeScript, Node.js, PostgreSQL, SQL, REST API design, scheduled jobs"
       },
       {
-        "title": "DATA PRODUCTS",
+        "title": "DATA",
         "color": "none",
-        "list": "ETL, data quality, validation, feature engineering, KPIs, dashboards, reporting, spatiotemporal data"
+        "list": "Python and DuckDB pipelines, ETL, data quality and validation, data models and exchange formats, KPIs, dashboards, automated reporting"
       },
       {
-        "title": "STORAGE & OPS",
+        "title": "APPLIED AI",
         "color": "yellow",
-        "list": "PostgreSQL, MySQL, Oracle SQL, Supabase, NoSQL, Elasticsearch, Redis, Docker, CI/CD, Grafana"
+        "list": "Computer use agents, tool calling, structured outputs, retrieval and embeddings, evaluation, cost control"
       },
       {
-        "title": "FRONT & AI",
+        "title": "FRONT & DELIVERY",
         "color": "none",
-        "list": "TypeScript, JavaScript, Next.js, Vue, Angular, admin UX, LLMs, RAG, embeddings, evaluation"
+        "list": "React, Next.js, Vite, Tailwind CSS, pytest, Vitest, Playwright, Docker, GitHub Actions, Vercel, Supabase, monitoring"
       }
     ]
   },
   "recognition": [
     {
+      "org": "SGAE",
+      "award": "Data architecture for France's 2028 to 2034 EU funds"
+    },
+    {
       "org": "AMPHITRITE",
-      "award": "End-to-end data products for CMA CGM, SUBSEA7, and Orange Marine"
+      "award": "Production platform used by CMA CGM, Subsea7 and Orange Marine"
     },
     {
       "org": "KPMG FRANCE",
-      "award": "KP:AI — #1 at IntelligencIA 2026 · 100+ teams · 350 engineering students"
+      "award": "KP:AI · first prize at IntelligencIA 2026 · 100+ teams"
     },
     {
       "org": "EFREI",
-      "award": "Engineering degree · Data Engineering specialization · 2026"
+      "award": "Engineering degree, Master's level · 2026"
     },
     {
       "org": "LANGUAGES",
-      "award": "French and English native · Arabic fluent"
+      "award": "French native · English bilingual (C2) · Arabic conversational"
     }
   ],
   "articles": [
     {
-      "kind": "MEMOIRE",
-      "title": "DU PROTOTYPE AU SERVICE EN PRODUCTION — VOYAGE REPORT, IA GENERATIVE, VALIDATION HUMAINE",
+      "kind": "MÉMOIRE",
+      "title": "DU PROTOTYPE AU SERVICE EN PRODUCTION · VOYAGE REPORT, IA GÉNÉRATIVE, VALIDATION HUMAINE",
       "href": "Memoire_Liam_Abourousse.pdf"
     },
     {
       "kind": "CV EN",
-      "title": "SOFTWARE ENGINEER — PYTHON, DATA PRODUCTS, B2B SAAS",
+      "title": "FULLSTACK SOFTWARE ENGINEER · DATA INFRASTRUCTURE & APPLIED AI",
       "href": "CV_SOFT_EN.pdf"
     },
     {
       "kind": "CV FR",
-      "title": "SOFTWARE, DATA & AI ENGINEER — PYTHON, GENAI & DATA PRODUCTS",
+      "title": "SOFTWARE ENGINEER · DATA ENGINEER AU SGAE",
       "href": "CV_SOFT.pdf"
     },
     {
       "kind": "GITHUB",
-      "title": "BARDAKOR — CODE, EXPERIMENTS, PRODUCT ENGINEERING",
+      "title": "BARDAKOR · TALLYCLERK, CLAUSEBOUND, CLIP FACTORY, RESEARCH CODE",
       "href": "https://github.com/Bardakor"
     },
     {
       "kind": "LINKEDIN",
-      "title": "LIAM ABOUROUSSE — SOFTWARE, DATA & AI ENGINEER",
+      "title": "LIAM ABOUROUSSE · SOFTWARE, DATA & AI ENGINEER",
       "href": "https://www.linkedin.com/in/liam-abourousse/"
     }
   ],
@@ -183,6 +200,6 @@
   },
   "footer": {
     "left": "© 2026 LIAM ABOUROUSSE",
-    "right": "PARIS // DATA PRODUCTS // MARITIME OPS"
+    "right": "PARIS // DATA PRODUCTS // APPLIED AI"
   }
 }
