@@ -37,6 +37,16 @@
   "projects": [
     {
       "num": "01",
+      "title": "Before Friday",
+      "subtitle": "PERSONAL PROJECT · FUNDRAISING TRACKER FOR FOUNDERS",
+      "tags": ["Next.js / TypeScript", "PostgreSQL", "API Integrations", "MCP Server"],
+      "desc": "Founders track a raise across a sheet, an inbox and their head. Before Friday keeps one record of who owes what and which money is real: €600k that was only discussed adds €0. Suggestions quote the words they come from, and a person decides what to save. Live, with an open demo on a made-up company.",
+      "accent": "blue",
+      "href": "https://beforefriday.work",
+      "cta": "VISIT BEFOREFRIDAY.WORK ↗"
+    },
+    {
+      "num": "02",
       "title": "Tallyclerk",
       "subtitle": "PERSONAL PROJECT · CHECKING WHAT A COMPUTER USE AGENT DID",
       "tags": ["Python / FastAPI", "React / TypeScript", "Computer Use Agents", "Evaluation"],
@@ -46,7 +56,7 @@
       "cta": "READ THE CASE STUDY →"
     },
     {
-      "num": "02",
+      "num": "03",
       "title": "Clausebound",
       "subtitle": "PERSONAL PROJECT · AUDITABLE AI FOR HEALTH INSURANCE CLAIMS",
       "tags": ["Python / FastAPI", "React / TypeScript", "AI Agents", "Evaluation"],
@@ -56,7 +66,7 @@
       "cta": "READ THE CASE STUDY →"
     },
     {
-      "num": "03",
+      "num": "04",
       "title": "Voyage Report",
       "subtitle": "AMPHITRITE · FROM PROTOTYPE TO OPERATED SERVICE",
       "tags": ["Python / FastAPI", "PDF Automation", "Scheduled Delivery", "Admin & Monitoring"],
@@ -66,7 +76,7 @@
       "cta": "READ THE THESIS (FR) ↗"
     },
     {
-      "num": "04",
+      "num": "05",
       "title": "Clip Factory",
       "subtitle": "OPEN SOURCE · LOCAL AI CLIPPING STUDIO",
       "tags": ["Python / FastAPI", "Next.js", "Local Whisper", "LLM Ranking"],
@@ -76,7 +86,7 @@
       "cta": "CODE ON GITHUB ↗"
     },
     {
-      "num": "05",
+      "num": "06",
       "title": "De-margining Artifact",
       "subtitle": "PUBLISHED RESEARCH CODE · FORECAST EVALUATION",
       "tags": ["Python", "Statistics", "Pre-registered Study", "Reproducible Research"],
@@ -86,7 +96,7 @@
       "cta": "PAPER & CODE ON GITHUB ↗"
     },
     {
-      "num": "06",
+      "num": "07",
       "title": "KP:AI",
       "subtitle": "KPMG INTELLIGENCIA 2026 · FIRST PRIZE, SUPPLY CHAIN DIGITAL TWIN",
       "tags": ["Supply Chain", "Digital Twin", "Scenario Simulation", "Optimization"],
